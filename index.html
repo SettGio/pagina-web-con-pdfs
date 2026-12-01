@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sergio Guasca, Diseñador Gráfico</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+
+</head>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+<style>
+  .menu-inferior {
+    position: fixed;
+    top: 25px;
+  margin-top: 20px;
+  margin-left:20px;
+  z-index: 10;
+  width: fit-content;
+  }
+  .logo-demonio {
+    position: absolute;
+    top: 10%;
+    right: 50px;
+    transform: translateY(-50%);
+    max-height: 230px;
+    width: auto;
+    mix-blend-mode: lighten;
+  }
+
+  .bloque-titulo {
+    position: relative;
+    display: inline-block;
+    /* se ajusta al ancho del bloque de textos */
+    padding: 15px 30px;
+  }
+
+  .bloque-titulo .garras-fondo {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    /* Centra la imagen exactamente detrás del texto */
+    width: 240px;
+    /* Ajusta este tamaño a tu gusto */
+    height: auto;
+    z-index: 1;
+    /* Queda atrás */
+    pointer-events: none;
+    /* Evita que bloquee clics o selección de texto */
+  }
+
+  .bloque-titulo .texto-encima {
+    position: relative;
+    z-index: 2;
+    /* Queda por encima de las garras */
+  }
+
+  .fuente-bebas {
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 400;
+    /* Regular */
+    letter-spacing: 1.5px;
+    /* Le da aire entre letras, queda muy bien en Bebas Neue */
+  }
+
+  .caja1 {
+    background-color: rgba(253, 232, 186, 0.945);
+    min-height: 1250px;
+    position: relative;
+    overflow-x: hidden;
+    padding-bottom: 80px;
+    /* Evita que las imágenes laterales creen barra horizontal */
+  }
+
+  .adorno-izq,
+  .adorno-der {
+    position: fixed;
+    top: 250px;
+    width: 900px;
+    /* Ajusta el ancho según qué tanto quieras que entren hacia dentro*/
+    max-width: 25vw;
+    /* En pantallas pequeñas se encogen para no tapar el texto */
+    height: 75%;
+    object-fit: contain;
+    pointer-events: none;
+    /* Permite hacer clic en botones o textos encima sin bloqueos */
+
+    z-index: 1;
+  }
+
+  .adorno-izq {
+    left: 0;
+
+  }
+
+  .adorno-der {
+    right: 0;
+    transform: scaleX(-1);
+    /* Espeja el mismo diseño hacia la derecha si usas el mismo archivo*/
+  }
+
+  /* Asegura que tu contenido (menú, tarjetas, PDFs) quede por encima de los leones laterales */
+  .contenido-pricnipa {
+    position: relative;
+    z-index: 2;
+  }
+
+  .caja2 {
+    background-color: rgb(0, 0, 0);
+    height: 250px;
+  }
+
+  .caja3 {
+    position: absolute;
+    top: 300px;
+    left: 0;
+    right: 0;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50px;
+    min-width: 900px;
+    max-width: 900px;
+    height: 750px;
+    z-index: 2;
+  }
+  .caja4{
+background-color: #000000;
+  color: #ffd000;
+  min-height: 180px;
+  padding: 35px 20px;
+  position: relative;
+  z-index: 3;
+  border-top: 3px solid #e59a13;
+  }
+</style>
+
+<body>
+  <!--AQUI ESTA LA CAJA UNO-->
+
+  <div class="container-flud">
+    <div class="row">
+      <div class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12 col-xxl-12 caja1">
+
+        <!-- todo lo que vaya aqui son los leones-->
+        <img src="multimedia/leon para fondo.webp" alt="adorno izquierdo" class="adorno-izq">
+        <img src="multimedia/leon para fondo.webp" alt=" adorno derecho" class="adorno-der">
+
+        <div class="contenido-pricnipa">
+
+        </div>
+
+        <!-- AQUI ESTA LA CAJA DOS-->
+        <div class="row">
+          <div class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12 col-xxl-12 caja2">
+            <div class="row align-items-center h-100">
+              <div class="col-12 col-md-3 text-md-end">
+                <img src="multimedia/logo-leon2.webp" alt="leon logo" class="logo-demonio">
+              </div>
+              <br>
+
+              <div class="col-12 text-center">
+                <div class="bloque-titulo">
+                  <img src="multimedia/garras1.webp" alt="garras del leon" class="garras-fondo">
+                  <div class="texto-encima">
+                    <h1 class="text-warning fuente-bebas mb-0">Sergio Guasca</h1>
+                    <h3 class="text-warning fuente-bebas mb-2">Diseñador Gráfico</h3>
+                    <br>
+
+                    <h4 class="text-warning fuente-bebas mb-0">Brillaré como fuego solar</h4>
+                  </div>
+                </div>
+              </div>
+              <div class="menu-inferior">
+              <div class="dropdown">
+                <button class="btn btn-secondary dropdown-toggle text-warning" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false" style="background-color: black;">
+                  Dropdown button
+                </button>
+                <ul class="dropdown-menu " style="background-color: black;">
+                  <li><a class="dropdown-item text-warning" href="#seccion-investigacion">Investigacion</a></li>
+                  <li><a class="dropdown-item text-warning" href="#seccion-brief">Brief</a></li>
+                  <li><a class="dropdown-item text-warning" href="#">Concepto de idea</a></li>
+                  <li><a class="dropdown-item text-warning" href="#">Producto</a></li>
+                  <li><a class="dropdown-item text-warning" href="#">Bocetos</a></li>
+                  <li><a class="dropdown-item text-warning" href="#">Fireware</a></li>
+                  <li><a class="dropdown-item text-warning" href="#">Mockups</a></li>
+                  <li><a class="dropdown-item text-warning" href="#">Prototipos</a></li>
+                  <li><a class="dropdown-item text-warning" href="#seccion-manual">Manual de marca</a></li>
+                  <li><a class="dropdown-item text-warning" href="#seccion-diseño">Diseño de personaje</a></li>
+                  <li><a class="dropdown-item text-warning" href="#">Portafolio de diseñador</a></li>
+                </ul>
+              </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        <!--AQUI ESTA CAJA TRES-->
+        <div class="col-9 col-sm-9 col-md-9 col-lg-9 col-xl-9 col-xxl-9 caja3 ">
+          <!--AQUI ESTA LA INVESTIGACION-->
+          <iframe src="pdf/INFORME DE REFERENTES DE DISEÑADORES.pdf" width="100%" height="800px" loading="lazy"
+            style="border: 0;" title="Vista previa del documento PDF" id="seccion-investigacion">
+          </iframe>
+          <br>
+          <br>
+          <!--AQUI ESTA EL BRIEF-->
+          <iframe src="pdf/BRIEF.pdf" width="100%" height="800px" loading="lazy" style="border: 0;"
+            title="Vista previa del documento PDF" id="seccion-brief">
+            ></iframe>
+          <br>
+          <br>
+          <!--AQUI ESTA EL MANUAL DE MARCA-->
+          <iframe src="pdf/MANUAL DE MARCA.pdf" width="100%" height="800px" loading="lazy" style="border: 0;"
+            title="Vista previa del documento PDF" id="seccion-manual">
+            ></iframe>
+            <br>
+            <br>
+
+           <!--AQUI ESTAN LOS BOCETOS DEL PERSONAJE-->
+
+            <iframe src="pdf/bocetos.pdf" width="100%" height="800px" loading="lazy" style="border: 0;"
+            title="Vista previa del documento PDF" id="seccion-diseño">
+            ></iframe>
+        </div>
+      </div>
+             <!--AQUI ESTA CAJA CUATRO-->
+             <div class="row mx-0">
+              <div class="col-12 caja4 ">
+                <div class="countainer text-center">
+                  <h3 class="fuente-bebas mb-2">Sergio Guasca - Diseñador gráfico</h3>
+                  <p class="mb-02"> correo: Sergiockguasca@gmail.com - Teléfono:3214321911
+                    <p class="mb-0" style="font-size: 09rem; opacity: 0.85;">
+
+                    </p> 
+
+                  </p>
+                </div>
+              </div>
+             </div>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+          integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+          crossorigin="anonymous"></script>
+</body>
+
+</html>
